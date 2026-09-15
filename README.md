@@ -8,8 +8,7 @@ possible, and lately gravitating towards Astro. I find there's something
 satisfying about shipping a site that's just well-structured HTML, minimal JS,
 and loads instantly.
 
-Currently working at [program.studio](https://program.studio), always working
-on something on the side.
+Currently focused on Python and Application Development at [Itic Bcn][https://agora.xtec.cat/iticbcn/], always building something on the side.
 
 - 📍 Barcelona, Spain
 - ✉️ [oriolgfarssac@gmail.com](mailto:oriolgfarssac@gmail.com)
