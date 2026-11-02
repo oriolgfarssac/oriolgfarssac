@@ -8,7 +8,9 @@ possible, and lately gravitating towards Astro. I find there's something
 satisfying about shipping a site that's just well-structured HTML, minimal JS,
 and loads instantly.
 
-Currently focused on Python and Application Development at [ITIC Bcn](https://agora.xtec.cat/iticbcn/), always building something on the side.
+Currently building [Cozy Work](https://www.cozy-work.es/), a platform to discover
+laptop-friendly places to work and study in Barcelona, while focusing on Ai
+Application Development with Python at [ITIC Bcn](https://agora.xtec.cat/iticbcn/).
 
 * 📍 Barcelona, Spain
 * ✉️ [oriolgfarssac@gmail.com](mailto:oriolgfarssac@gmail.com)
