@@ -1,17 +1,14 @@
 ## Hi, I'm Oriol 👋
 
-Web developer based in Barcelona. I like building things that are fast, clean,
-and don't get in the user's way.
+Software developer based in Barcelona, working at the intersection of web development and applied AI.
 
-I'm drawn to the server-first, keep-it-simple side of the web — vanilla when
-possible, and lately gravitating towards Astro. I find there's something
-satisfying about shipping a site that's just well-structured HTML, minimal JS,
-and loads instantly.
+I enjoy building fast, reliable and thoughtfully designed products. I'm particularly interested in AI agents, LLM integrations, model routing and the infrastructure behind AI-powered applications.
 
-Currently building [Cozy Work](https://www.cozy-work.es/), a platform to discover
-laptop-friendly places to work and study in Barcelona, while focusing on Ai
-Application Development with Python at [ITIC Bcn](https://agora.xtec.cat/iticbcn/).
+Currently building [Resolty](https://resolty.com), a multi-model AI workspace that helps teams access leading AI models, optimise costs and work more efficiently.
 
-* 📍 Barcelona, Spain
-* ✉️ [oriolgfarssac@gmail.com](mailto:oriolgfarssac@gmail.com)
-* 🔭 Open to collaborating on web projects
+I'm also studying AI Application Development with Python at [ITIC Barcelona](https://agora.xtec.cat/iticbcn/), while continuing to explore AI engineering and system architecture.
+
+- 📍 Barcelona, Spain
+- 🛠️ TypeScript, Python, Next.js, Astro & Docker
+- ✉️ [oriolgfarssac@gmail.com](mailto:oriolgfarssac@gmail.com)
+- 🔭 Open to collaborating on software and AI projects
